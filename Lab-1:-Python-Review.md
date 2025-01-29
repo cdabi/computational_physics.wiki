@@ -1,4 +1,4 @@
-#**Lab Goals:**
+# **Lab Goals:**
 
 A simple python review that allows you to properly utilize the coding language to fully understand the basics. In this lab you will review:
 - python syntax
