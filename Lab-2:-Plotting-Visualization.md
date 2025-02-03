@@ -5,8 +5,8 @@ In this lab, we are introduced to basic plots. However these basic plots will be
 ## **Getting Started**
 
 To execute most functions in python, numpy will be used. Regarding anything plotting related, matplot will be used. Before starting any notebook, it is highly recommended to import any of the libraries you will use. This eliminates any worry later on about importing again. See the example below of how importing libraries work. 
-``` 
-python
+``` python
+
 import numpy as np                                        #imports the numpy library
 from matplotlib import pyplot as plt                      #imports the pyplot function from the matplot library
 from astropy.table import Table                           #imports Table from the astropy library
