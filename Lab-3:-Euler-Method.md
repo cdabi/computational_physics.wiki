@@ -77,3 +77,23 @@ And the graph of this looks like:
 
 ### **Showing How Timesteps can Affect the Accuracy of the Euler Approximation**
 
+Now just to play around with the time steps, it can show how accurate a higher and/or lower timestep value can affect your data. Using three timestep values, of 0.5s, 0.2 and the original 0.05s, create 3 values for each of these that can be called later. This is done by utilizing your calculate and initialize functions, but just replace the "dt" in each with the new time step value you want. Set this equal to tp'insert timestep' and np'insert timestep'. Then when this is plotted along side of the analytical formula, it shows how the larger the timestpe is, the less accurate it becomes. 
+
+```python
+
+# code to plot the 3 different results
+plt.plot(tp05,np05,"ks")
+plt.plot(tp2,np2,"bs")
+plt.plot(tp5,np5,"rs")
+# code to plot the analytic solution
+plt.plot(t,N0*np.exp(-t/tau),"g")
+# include a legend
+plt.legend(["dt=0.05","dt=0.2","dt=0.5","analytic"])
+# label your axes
+plt.xlabel("Time(s)")
+plt.ylabel("Number of Nuclei")
+# add a title
+plt.title("Number of Nuclei vs Time")
+```
+![image](https://github.com/user-attachments/assets/5d7d0de5-7012-48e8-8308-9024da2dca0a)
+
