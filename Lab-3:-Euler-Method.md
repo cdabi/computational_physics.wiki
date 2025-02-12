@@ -6,7 +6,7 @@ The end goal of this lab is to show how the Euler Method can be used to model sy
 
 Before diving into the lab, an understanding of the basics to the Euler method needs to be understood first. A regular differential equation finds, roughly, the change of one variable in relativity to another. From this, the Taylor expansion can be used to find an approximation of a number, where the larger the sampling is the more accurate the Taylor expansion becomes. Moving along, the main focus of this lab is around the Euler method. As described above, since it is used to find decay, in this lab it will be used to find decay of radioactive substances. It is as follows, the initial sampling decays by means of the rate of change of "e" to the negative time divided by tau (Tau being the half-life of the element). 
  
-## **How This Was Used in This Lab**
+## **How This Was Used in Lab: Euler Method**
 
 ### **The Basic Definition**
 
@@ -97,3 +97,4 @@ plt.title("Number of Nuclei vs Time")
 ```
 ![image](https://github.com/user-attachments/assets/5d7d0de5-7012-48e8-8308-9024da2dca0a)
 
+## **Euler Method for Cyclist with Air Resistance** 
