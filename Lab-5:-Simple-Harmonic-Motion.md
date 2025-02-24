@@ -15,4 +15,5 @@ plt.ylabel('Position(m)')
 plt.title('Position vs Time')
 ```
 ![image](https://github.com/user-attachments/assets/69b99837-cf28-42e0-a660-15b1d9f5d9c5)
+
 The blue dots are the data points itself, and the cyan line is the analytical solution graphed against it. 
