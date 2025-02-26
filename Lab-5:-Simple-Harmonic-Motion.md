@@ -17,3 +17,26 @@ plt.title('Position vs Time')
 ![image](https://github.com/user-attachments/assets/69b99837-cf28-42e0-a660-15b1d9f5d9c5)
 
 The blue dots are the data points itself, and the cyan line is the analytical solution graphed against it. 
+
+## **Part 2: Model Motion with Euler Model**
+
+Now that we have the basis down for the graph of the model, we can apply the Euler model. You will create a formula to find acceleration, an initialize function to create empty t, x, and v tables. After that, you will create a calculate function which will use the Euler model to create a graph that is similar to the graph of your initial data. When this is done, use the same code in the main program from part 1, change the inputs that need to be changed. Your graph should look something like this:
+
+![image](https://github.com/user-attachments/assets/4a244cea-8230-4b29-a67a-8a3e123df616)
+
+## **Part 3: Model Motion with Euler-Cromer Method**
+
+In this last part, it may seem almost identical to part 2 with creating an initialize function and a calculate function. However, the difference is in the Euler-Cromer method, we will omit the V[i-1] for just V[i] when finding xi. The code follows below.
+
+``` python
+
+def euler_cromer_calculate(t,x,v,k,m,dt):
+   for i in range(1,len(t)):
+     t[i] = t[i-1] + dt    
+     v[i] = v[i-1] + acceleration(k,m,x[i-1])*dt
+     x[i] = x[i-1] + v[i]*dt
+     return t, x, v
+```
+
+
+
