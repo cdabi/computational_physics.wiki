@@ -24,6 +24,8 @@ Now that we have the basis down for the graph of the model, we can apply the Eul
 
 ![image](https://github.com/user-attachments/assets/4a244cea-8230-4b29-a67a-8a3e123df616)
 
+As shown in this graph, it can be shown that the Euler overlay starts out perfectly overlaid and then increasingly grows in amplitude per period.  
+
 ## **Part 3: Model Motion with Euler-Cromer Method**
 
 In this last part, it may seem almost identical to part 2 with creating an initialize function and a calculate function. However, the difference is in the Euler-Cromer method, we will omit the V[i-1] for just V[i] when finding xi. The code follows below.
