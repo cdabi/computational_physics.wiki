@@ -1,3 +1,5 @@
 # **Lab 6: Planetary Motion**
 
-In this
+## **Overview**
+
+In this lab, our goal is to model the motion of a planet orbiting a star
