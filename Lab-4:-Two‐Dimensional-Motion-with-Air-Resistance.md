@@ -1,5 +1,3 @@
-# **Lab 4: Two-Dimensional Motion with Air Resistance**
-
 ## **Overview**
 
 The goal of this lab is to utilize the Euler method in order to model systems which change over time. Once it is able to describe the way in which a system changes with time, it can then be determined how the system is changing by utilizing tiny time intervals. 
