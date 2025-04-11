@@ -1,4 +1,4 @@
-# ** Overview ** 
+# **Overview** 
 
 Earthquakes are a phenomenon that occurs way more often than most people think. While most only think of earthquakes when the major ones hit, such as the Mexico City one in 1985, they are more common than that. Regularly, there are tiny ones happening as earth's tectonic plates are constantly shifting both into and apart from each other. One major focal point in studying earthquakes are their resonance in real world applications. The Mexico City earthquake absolutely crumbled buildings that were between 6 and 15 stories, everything else was mostly untouched. The goal of this lab is to analyze the 'why' aspect of, well why this happened. 
 
