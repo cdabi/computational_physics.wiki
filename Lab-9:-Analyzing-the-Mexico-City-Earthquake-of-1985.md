@@ -57,4 +57,8 @@ Then, using the fft and rfft function in the numpy module, take the 'np.fft.rfft
 
 ![image](https://github.com/user-attachments/assets/9bf97ea8-0e3d-44f9-8f9b-6b17cd1ee0af)
 
-Then, 
+Then, using Nyquist = N //2+1 and frequency is the fft of acceleration, you can graph what this looks like. 
+
+## **Analyzing**
+
+From the data you have graphed, and analyzed with the acceleration, velocity and displacement of the shock wave from the earthquake, conclusions can be drawn. It was found the most dominant frequency was between 0 and 0.1, with an acceleration on 60000 cm/s^2. This meaning that houses, when inverted, around 6 stories were most likely to be affected by the earthquake. When it comes to the building code of Mexico City, given that it is in an area prone to earthquakes, it should be updated to reflect that. In many earthquake prone areas, the buildings are designed to be resistant against them. Something as simple as cross bracing in a building can do wonders against a building crumbling and falling. 
