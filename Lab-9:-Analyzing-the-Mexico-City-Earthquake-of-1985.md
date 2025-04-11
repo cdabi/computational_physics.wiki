@@ -10,8 +10,7 @@ This lab was designed to analyze the data from the Mexico City Earthquake of 198
 
 To start, you will simply read in the file using the !wget prompt in python. Then you will read in the file, and save the latitude and longitudes from the data in the file. Using this data saved, simply plot the latitudes against the longitude as such: 
 
-``` 
-python
+``` python
 plt.figure()
 plt.scatter(longitude, latitude)
 plt.xlabel('longitude')
@@ -30,8 +29,7 @@ Then, using the magnitude and the quantity of earthquakes, save the data from th
 
 Using !wget aganin, upload the file with the data from the Mexico City earthquake, and read it in using the 'Table.read' function. Then, save the accelerations, velocity, displacement, and time data from the graph, and plot the first three categories against the time. they should look something like this:
 
-```
-python
+```python
 accel = mex['accel']
 vel = mex['vel']
 disp = mex['displ']
