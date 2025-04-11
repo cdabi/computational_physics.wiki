@@ -52,3 +52,9 @@ plt.ylabel('displacement')
 ```
 
 ![image](https://github.com/user-attachments/assets/82b2541d-cce4-424b-8829-d6ec68eb8c77)
+
+Then, using the fft and rfft function in the numpy module, take the 'np.fft.rfft' of acceleration, velocity, and displacement and graph these as well. Those results should look something like this:
+
+![image](https://github.com/user-attachments/assets/9bf97ea8-0e3d-44f9-8f9b-6b17cd1ee0af)
+
+Then, 
